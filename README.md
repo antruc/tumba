@@ -1,8 +1,7 @@
 # tumba
 
-**Encrypt any file with a password from the terminal. AES-GCM 256 with a
-PBKDF2 key, the original file name hidden inside the ciphertext, and nothing
-ever overwritten**
+**Small Node.js CLI that encrypts any file with a password and decrypts it back. AES-GCM 256 with a
+PBKDF2 key**
 
 [![npm](https://img.shields.io/npm/v/tumba)](https://www.npmjs.com/package/tumba)
 ![Node 22+](https://img.shields.io/badge/node-22%2B-339933?logo=nodedotjs&logoColor=white)
@@ -12,9 +11,7 @@ ever overwritten**
 
 > Tomb *(noun)*: A vault or chamber for burial of the dead
 
-tumba is a small Node.js CLI that encrypts any file with a password and
-decrypts it back. You type the password at a prompt, and the original file
-stays untouched:
+**Do you want to save or send a file that only someone who knows the password can open?** Encrypt it from the terminal: tumba prompts you for a password and creates a randomly named .tumba file
 
 ```
 $ tumba -e secrets.pdf
