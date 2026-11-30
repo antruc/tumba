@@ -1,6 +1,6 @@
 {
   "name": "tumba",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Encrypt and Decrypt files using AES-GCM 256 with PBKDF2 derived keys",
   "type": "module",
   "bin": {
@@ -40,7 +40,7 @@
     "bin/",
     "lib/"
   ],
-  "homepage": "https://github.com/antruc/tumba#readme",
+  "homepage": "https://antruc.dev/tumba",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/antruc/tumba.git"
