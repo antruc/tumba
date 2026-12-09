@@ -1,7 +1,7 @@
 # tumba
 
 **Small Node.js CLI that encrypts any file with a password and decrypts it back. AES-GCM 256 with a
-PBKDF2 key**
+PBKDF2 key.**
 
 [![npm](https://img.shields.io/npm/v/tumba)](https://www.npmjs.com/package/tumba)
 ![Node 22+](https://img.shields.io/badge/node-22%2B-339933?logo=nodedotjs&logoColor=white)
@@ -11,7 +11,7 @@ PBKDF2 key**
 
 > Tomb *(noun)*: A vault or chamber for burial of the dead
 
-**Do you want to save or send a file that only someone who knows the password can open?** Encrypt it from the terminal: tumba prompts you for a password and creates a randomly named .tumba file
+**Do you want to save or send a file that only someone who knows the password can open?** Encrypt it from the terminal: tumba prompts you for a password and creates a randomly named .tumba file.
 
 ```
 $ tumba -e secrets.pdf
@@ -30,7 +30,7 @@ secrets.pdf created
 random name, so neither its name nor its type gives away what is inside; the
 original name travels encrypted and comes back on decrypt. To open one,
 install tumba (`npm install -g tumba`) and run `tumba -d <file>.tumba` with the
-password used to create it
+password used to create it.
 
 ## Contents
 
@@ -67,7 +67,7 @@ password used to create it
 
 ## Installing
 
-Requires [Node.js](https://nodejs.org) 22 or later
+Requires [Node.js](https://nodejs.org) 22 or later.
 
 ```bash
 npm install -g tumba
@@ -149,11 +149,11 @@ cannot write outside the output folder. On Windows, characters the file
 system rejects or treats specially (`< > : " | ? *` and control characters)
 are replaced with `_`, so a file encrypted on Linux as `a:b.txt` comes back
 as `a_b.txt`. An empty or unusable name falls back to the `.tumba` file's
-own name
+own name.
 
 Files without `SIGNATURE` are read as the 1.0.x format (`salt + iv + cipher`,
 no stored name). Their extension is guessed from the content with
-[file-type](https://github.com/sindresorhus/file-type)
+[file-type](https://github.com/sindresorhus/file-type).
 
 ## Known limitations
 
