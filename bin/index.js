@@ -49,6 +49,8 @@ const checkFile = (file) => {
   if (!stat.isFile()) throw new Error('Path must be a file');
 };
 
+// Only validates an explicit -i. Encrypt enforces a sane minimum; decrypt
+// accepts any positive count, since legacy files may use any value.
 const checkIterations = (min) => {
   if (
     iterations !== undefined &&
@@ -107,6 +109,8 @@ const run = async () => {
   }
 };
 
+// Exit codes: 130 for Ctrl+C at a prompt (shell convention for SIGINT), 1 for
+// any other error. exitCode instead of exit() lets stdout flush.
 run().catch((error) => {
   if (error.name === 'ExitPromptError') {
     console.log('Process cancelled');
